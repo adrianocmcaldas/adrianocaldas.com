@@ -99,7 +99,7 @@ test("uses the shared contact function and Turnstile contact contract", async ()
   const declared = source.match(/const defaultContactEndpoint =\s*"([^"]+)"/);
 
   assert.ok(declared, "app/contact-form.tsx declares the contact function's address");
-  assert.equal(declared[1], "https://fn-z9apn7.general.cinteca.space/");
+  assert.equal(declared[1], "https://fn-fyr62u.websites.cinteca.space/");
   assert.match(source, /process\.env\.NEXT_PUBLIC_CONTACT_ENDPOINT \|\| defaultContactEndpoint/);
   assert.match(source, /fetch\(contactEndpoint,/);
   assert.match(source, /NEXT_PUBLIC_TURNSTILE_SITE_KEY/);

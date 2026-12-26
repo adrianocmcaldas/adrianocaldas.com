@@ -44,4 +44,4 @@ npm run build:s3   # gera out/ (exportação estática)
 
 O conteúdo de `out/` é publicado como site estático (S3 + CloudFront) no domínio `adrianocaldas.com`.
 
-O endereço da função de contato está em `app/contact-form.tsx` (`defaultContactEndpoint`, hoje `https://fn-z9apn7.general.cinteca.space/`); `NEXT_PUBLIC_CONTACT_ENDPOINT` substitui-o numa build. Uma build publicada precisa também de `NEXT_PUBLIC_TURNSTILE_SITE_KEY` (sem ela o formulário mostra só o aviso de configuração e não envia).
+O endereço da função de contato está em `app/contact-form.tsx` (`defaultContactEndpoint`, hoje `https://fn-fyr62u.websites.cinteca.space/`); `NEXT_PUBLIC_CONTACT_ENDPOINT` substitui-o numa build. Uma build publicada precisa também de `NEXT_PUBLIC_TURNSTILE_SITE_KEY` (sem ela o formulário mostra só o aviso de configuração e não envia).
